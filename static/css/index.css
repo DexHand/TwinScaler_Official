@@ -320,3 +320,8 @@ a:focus-visible {
 [aria-labelledby="correlation-check-title"] .pipeline-figure + .pipeline-divider {
   margin-top: 0.75rem;
 }
+
+[aria-labelledby="correlation-check-title"] .pipeline-figure img {
+  width: 90%;
+  margin-inline: auto;
+}
