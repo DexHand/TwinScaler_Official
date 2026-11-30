@@ -60,13 +60,15 @@ body {
   padding-bottom: 0;
 }
 
-.overview-figure img {
+.overview-figure img,
+.pipeline-figure img {
   display: block;
   width: 100%;
   height: auto;
 }
 
-.overview-figure figcaption {
+.overview-figure figcaption,
+.pipeline-figure figcaption {
   margin-top: 0.75rem;
   font-size: 1rem;
   line-height: 1.65;

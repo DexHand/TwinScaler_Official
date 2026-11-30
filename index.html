@@ -81,6 +81,29 @@
         </div>
       </div>
     </section>
+    <section class="section pipeline-section" aria-labelledby="reconstruction-pipeline-title">
+      <div class="container is-max-desktop">
+        <h2 id="reconstruction-pipeline-title" class="title is-3 has-text-centered">TwinScaler Reconstruction &amp; Identification Pipeline</h2>
+        <figure class="pipeline-figure">
+          <img src="./assets/images/twin_framework.png" width="5803" height="2948" loading="lazy" alt="TwinScaler pipeline from multi-view robot demonstrations through agentic scene understanding, asset reconstruction, texture, scale and pose optimization, object tracking, and replay-based physics identification.">
+          <figcaption>
+            Overview of our automated digital twin reconstruction and identification pipeline. VLM-based understanding guides asset reconstruction and provides object physical priors. Iterative optimization aligns object textures, scales, and poses, while replay-based physics identification calibrates object physics from observed interactions. Together, these stages transform real-world robot demonstrations into simulation-ready digital twins with sim-real aligned visual appearance, spatial geometry, interaction outcomes, and physical properties.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section pipeline-section" aria-labelledby="scaling-pipeline-title">
+      <div class="container is-max-desktop">
+        <h2 id="scaling-pipeline-title" class="title is-3 has-text-centered">TwinScaler Trajectory Scaling Pipeline</h2>
+        <figure class="pipeline-figure">
+          <img src="./assets/images/scaler_framework.png" width="5680" height="1555" loading="lazy" alt="TwinScaler trajectory scaling through Gaussian initial-state sampling, SkillMimicGen trajectory generation, scene augmentation, policy training, and simulation and real-world deployment.">
+          <figcaption>
+            Overview of our automated data scaling pipeline. Gaussian sampling expands object initial state coverage, SkillMimicGen generates successful trajectories, and scene augmentation diversifies visual appearances. Together, they produce four groups of synthetic trajectories spanning IND/OOD initial states and visual appearances for policy training and deployment in simulation and the real world.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
 </body>
 </html>
