@@ -200,14 +200,6 @@ body {
   background: #363636;
 }
 
-.visualization-note {
-  margin-top: 0.5rem;
-  color: #666;
-  font-size: 0.875rem;
-  line-height: 1.5;
-  text-align: center;
-}
-
 .task-carousel:focus-visible,
 .task-carousel button:focus-visible {
   outline: 3px solid hsl(204, 86%, 53%);
