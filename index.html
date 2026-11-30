@@ -7,7 +7,7 @@
   <title>TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation</title>
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans:400,600,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/index.css?v=scaling-video-1">
+  <link rel="stylesheet" href="./static/css/index.css?v=policy-carousel-1">
   <script defer src="./static/js/fontawesome.all.min.js"></script>
   <script defer src="./static/js/task-carousel.js?v=1"></script>
   <script defer src="./static/js/section-videos.js?v=1"></script>
@@ -265,6 +265,57 @@
           <img src="./assets/images/inference_quantitative.png" width="5632" height="1840" loading="lazy" alt="Policy success rates in simulation and the real world across seven training configurations, evaluated under four combinations of IND and OOD initial states and visual appearances.">
           <figcaption>Policy success rates with increasing amounts of training data across eight TwinScaler tasks under four combinations of in-distribution (IND) and out-of-distribution (OOD) initial states and visual appearances. Red and blue bars show mean success rates in simulation and the real world, respectively; error bars indicate ±1 standard error across eight tasks. The x-axis labels indicate the number of training trajectories per task.</figcaption>
         </figure>
+        <div class="task-carousel policy-task-carousel" data-default-index="2" role="region" aria-roledescription="carousel" aria-label="TwinScaler real-world policy tasks" tabindex="0">
+          <div class="carousel-track">
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="1 of 8" data-task="T04" inert aria-hidden="true">
+              <h3 class="task-label">T04: put oreo cup into basket and lift basket</h3>
+              <video controls muted loop playsinline preload="none" width="1920" height="1080" poster="./assets/images/real_ood/t04.jpg" data-src="./assets/videos/real_ood/IMG_5392_oreo_inference_x2.mp4" aria-label="T04: put oreo cup into basket and lift basket">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="2 of 8" data-task="T05" inert aria-hidden="true">
+              <h3 class="task-label">T05: put ice cream into bowl</h3>
+              <video controls muted loop playsinline preload="none" width="1920" height="1080" poster="./assets/images/real_ood/t05.jpg" data-src="./assets/videos/real_ood/IMG_5364_icecream_inference_x2.mp4" aria-label="T05: put ice cream into bowl">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="3 of 8" data-task="T07">
+              <h3 class="task-label">T07: sweep cube with brush</h3>
+              <video controls muted loop playsinline preload="none" width="1920" height="1080" poster="./assets/images/real_ood/t07.jpg" data-src="./assets/videos/real_ood/IMG_5327_sweep_inference_x2.mp4" aria-label="T07: sweep cube with brush">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="4 of 8" data-task="T08" inert aria-hidden="true">
+              <h3 class="task-label">T08: insert tape roll onto stand</h3>
+              <video controls muted loop playsinline preload="none" width="1920" height="1080" poster="./assets/images/real_ood/t08.jpg" data-src="./assets/videos/real_ood/IMG_5363_tape_inference_x2.mp4" aria-label="T08: insert tape roll onto stand">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="5 of 8" data-task="T10" inert aria-hidden="true">
+              <h3 class="task-label">T10: cover blue and green cubes with blue and green cups</h3>
+              <video controls muted loop playsinline preload="none" width="1920" height="1080" poster="./assets/images/real_ood/t10.jpg" data-src="./assets/videos/real_ood/IMG_5338_cups_inference_x2.mp4" aria-label="T10: cover blue and green cubes with blue and green cups">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="6 of 8" data-task="T12" inert aria-hidden="true">
+              <h3 class="task-label">T12: hang hat on stand</h3>
+              <video controls muted loop playsinline preload="none" width="1920" height="1080" poster="./assets/images/real_ood/t12.jpg" data-src="./assets/videos/real_ood/IMG_5372_hat_inference_x2.mp4" aria-label="T12: hang hat on stand">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="7 of 8" data-task="T14" inert aria-hidden="true">
+              <h3 class="task-label">T14: close laptop lid</h3>
+              <video controls muted loop playsinline preload="none" width="1920" height="1080" poster="./assets/images/real_ood/t14.jpg" data-src="./assets/videos/real_ood/IMG_5379_laptop_inference_x2.mp4" aria-label="T14: close laptop lid">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="8 of 8" data-task="T16" inert aria-hidden="true">
+              <h3 class="task-label">T16: stand bottle upright</h3>
+              <video controls muted loop playsinline preload="none" width="1920" height="1080" poster="./assets/images/real_ood/t16.jpg" data-src="./assets/videos/real_ood/IMG_5371_bottle_inference_x2.mp4" aria-label="T16: stand bottle upright">Your browser does not support embedded video.</video>
+            </article>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="carousel-arrow previous-task" aria-label="Previous task"><span aria-hidden="true">&#10094;</span></button>
+            <span class="task-counter" aria-live="polite" aria-atomic="true">3 / 8</span>
+            <button type="button" class="carousel-arrow next-task" aria-label="Next task"><span aria-hidden="true">&#10095;</span></button>
+          </div>
+          <div class="task-pagination" aria-label="Choose a task">
+            <button type="button" class="task-dot" data-task-index="0" aria-label="Show T04: put oreo cup into basket and lift basket"></button>
+            <button type="button" class="task-dot" data-task-index="1" aria-label="Show T05: put ice cream into bowl"></button>
+            <button type="button" class="task-dot" data-task-index="2" aria-label="Show T07: sweep cube with brush" aria-current="true"></button>
+            <button type="button" class="task-dot" data-task-index="3" aria-label="Show T08: insert tape roll onto stand"></button>
+            <button type="button" class="task-dot" data-task-index="4" aria-label="Show T10: cover blue and green cubes with blue and green cups"></button>
+            <button type="button" class="task-dot" data-task-index="5" aria-label="Show T12: hang hat on stand"></button>
+            <button type="button" class="task-dot" data-task-index="6" aria-label="Show T14: close laptop lid"></button>
+            <button type="button" class="task-dot" data-task-index="7" aria-label="Show T16: stand bottle upright"></button>
+          </div>
+        </div>
         <hr class="pipeline-divider">
       </div>
     </section>
