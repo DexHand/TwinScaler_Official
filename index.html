@@ -7,9 +7,10 @@
   <title>TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation</title>
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans:400,600,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/index.css?v=carousel-1">
+  <link rel="stylesheet" href="./static/css/index.css?v=baseline-1">
   <script defer src="./static/js/fontawesome.all.min.js"></script>
   <script defer src="./static/js/task-carousel.js?v=1"></script>
+  <script defer src="./static/js/baseline-videos.js?v=1"></script>
 </head>
 <body>
   <main>
@@ -205,6 +206,52 @@
             <button type="button" class="task-dot" data-task-index="15" aria-label="Show T16: stand bottle upright"></button>
           </div>
         </div>
+        <hr class="pipeline-divider">
+      </div>
+    </section>
+
+    <section class="section baseline-section" aria-labelledby="baseline-comparison-title">
+      <div class="container is-max-desktop">
+        <h2 id="baseline-comparison-title" class="title is-3 has-text-centered">Real-to-Sim Baseline Comparison</h2>
+        <hr class="pipeline-divider">
+        <figure class="baseline-figure">
+          <div class="baseline-videos">
+            <video class="baseline-video" controls muted loop playsinline preload="none" width="3928" height="1532" poster="./assets/images/baseline/droid.jpg" data-src="./assets/videos/baseline/baseline_compare_droid.mp4" aria-label="Real-to-Sim baseline comparison on the DROID Dataset">Your browser does not support embedded video.</video>
+            <video class="baseline-video" controls muted loop playsinline preload="none" width="3928" height="1420" poster="./assets/images/baseline/twinscaler.jpg" data-src="./assets/videos/baseline/baseline_compare_twinscaler.mp4" aria-label="Real-to-Sim baseline comparison on the TwinScaler Dataset">Your browser does not support embedded video.</video>
+          </div>
+          <figcaption>Qualitative comparison of digital twins reconstructed by different methods on the TwinScaler and DROID datasets, highlighting differences in visual appearance and spatial geometry across multiple viewpoints.</figcaption>
+        </figure>
+        <figure class="baseline-table-figure">
+          <div class="baseline-table-scroll" role="region" aria-label="Quantitative real-to-sim comparison" tabindex="0">
+            <table class="baseline-table" aria-describedby="baseline-table-caption">
+              <thead>
+                <tr>
+                  <th scope="col" rowspan="2" class="method-column">Method</th>
+                  <th scope="colgroup" colspan="2">Interaction Quality</th>
+                  <th scope="colgroup" colspan="3">Visual Quality</th>
+                  <th scope="colgroup" colspan="2">Efficiency</th>
+                </tr>
+                <tr>
+                  <th scope="col">Replay Success↑</th>
+                  <th scope="col">Object Mask IoU↑</th>
+                  <th scope="col">PSNR (dB)↑</th>
+                  <th scope="col">SSIM↑</th>
+                  <th scope="col">LPIPS↓</th>
+                  <th scope="col">Time (h)↓</th>
+                  <th scope="col">Token Cost ($)↓</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">RoboSnap</th><td>31.25% / 28.13%</td><td>0.166 / 0.179</td><td>10.83 / 11.49</td><td>0.483 / 0.506</td><td>0.645 / 0.656</td><td>0.56</td><td><strong>0.23</strong></td></tr>
+                <tr><th scope="row">Agentic Real2Sim</th><td>46.88% / 53.13%</td><td>0.282 / 0.318</td><td>12.45 / <u>15.54</u></td><td>0.457 / <u>0.586</u></td><td>0.538 / <u>0.383</u></td><td><strong>0.42</strong></td><td>0.63</td></tr>
+                <tr><th scope="row">Real2Gym</th><td>56.25% / 62.50%</td><td><u>0.513</u> / <u>0.556</u></td><td><u>13.58</u> / 12.83</td><td>0.619 / 0.558</td><td><u>0.419</u> / 0.489</td><td>0.95</td><td>1.28</td></tr>
+                <tr><th scope="row">RoboSimStudio</th><td><u>65.63%</u> / <u>71.88%</u></td><td>0.393 / 0.458</td><td>13.13 / 13.56</td><td><u>0.625</u> / 0.552</td><td>0.475 / 0.502</td><td>0.82</td><td>1.67</td></tr>
+                <tr><th scope="row"><strong>TwinScaler (Ours)</strong></th><td><strong>93.75% / 81.25%</strong></td><td><strong>0.672 / 0.635</strong></td><td><strong>16.15 / 17.34</strong></td><td><strong>0.707 / 0.727</strong></td><td><strong>0.328 / 0.282</strong></td><td><u>0.48</u></td><td><u>0.32</u></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption id="baseline-table-caption">Quantitative comparison of interaction quality, visual quality, and reconstruction efficiency across different real-to-sim methods. Interaction and visual quality are evaluated by replaying recorded robot actions in reconstructed scenes. Paired values report TwinScaler / DROID results, each averaged over 32 selected episodes. Bold and underlined values indicate the best and second-best results, respectively.</figcaption>
+        </figure>
         <hr class="pipeline-divider">
       </div>
     </section>
