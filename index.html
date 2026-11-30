@@ -7,8 +7,9 @@
   <title>TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation</title>
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans:400,600,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="stylesheet" href="./static/css/index.css?v=carousel-1">
   <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script defer src="./static/js/task-carousel.js?v=1"></script>
 </head>
 <body>
   <main>
@@ -105,6 +106,106 @@
             Overview of our automated data scaling pipeline. Gaussian sampling expands object initial state coverage, SkillMimicGen generates successful trajectories, and scene augmentation diversifies visual appearances. Together, they produce four groups of synthetic trajectories spanning IND/OOD initial states and visual appearances for policy training and deployment in simulation and the real world.
           </figcaption>
         </figure>
+        <hr class="pipeline-divider">
+      </div>
+    </section>
+
+    <section class="section results-section" aria-labelledby="real2sim-results-title">
+      <div class="container is-max-desktop">
+        <h2 id="real2sim-results-title" class="title is-3 has-text-centered">Real-to-Sim Results on TwinScaler Dataset</h2>
+        <hr class="pipeline-divider">
+        <div class="task-carousel" data-default-index="6" role="region" aria-roledescription="carousel" aria-label="TwinScaler real-to-sim tasks" tabindex="0">
+          <div class="carousel-track">
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="1 of 16" data-task="T01" inert aria-hidden="true">
+              <h3 class="task-label">T01: insert butter into pot</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t01.jpg" data-src="./assets/videos/real2sim/insert_butter_into_pot_episode_000000.mp4" aria-label="T01: insert butter into pot">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="2 of 16" data-task="T02" inert aria-hidden="true">
+              <h3 class="task-label">T02: press masher in pot</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t02.jpg" data-src="./assets/videos/real2sim/press_masher_in_pot_episode_000004.mp4" aria-label="T02: press masher in pot">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="3 of 16" data-task="T03" inert aria-hidden="true">
+              <h3 class="task-label">T03: put orange into basket and lift basket</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t03.jpg" data-src="./assets/videos/real2sim/put_orange_into_basket_and_lift_basket_episode_000001.mp4" aria-label="T03: put orange into basket and lift basket">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="4 of 16" data-task="T04" inert aria-hidden="true">
+              <h3 class="task-label">T04: put oreo cup into basket and lift basket</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t04.jpg" data-src="./assets/videos/real2sim/put_oreo_cup_into_basket_and_lift_basket_episode_000001.mp4" aria-label="T04: put oreo cup into basket and lift basket">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="5 of 16" data-task="T05" inert aria-hidden="true">
+              <h3 class="task-label">T05: put ice cream into bowl</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t05.jpg" data-src="./assets/videos/real2sim/serve_ice_cream_into_bowl_episode_000001.mp4" aria-label="T05: put ice cream into bowl">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="6 of 16" data-task="T06" inert aria-hidden="true">
+              <h3 class="task-label">T06: cover blue cube with blue cup</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t06.jpg" data-src="./assets/videos/real2sim/cover_blue_cube_with_blue_cup_episode_000004.mp4" aria-label="T06: cover blue cube with blue cup">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="7 of 16" data-task="T07">
+              <h3 class="task-label">T07: sweep cube with brush</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t07.jpg" data-src="./assets/videos/real2sim/sweep_blue_cube_with_brush_episode_000000.mp4" aria-label="T07: sweep cube with brush">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="8 of 16" data-task="T08" inert aria-hidden="true">
+              <h3 class="task-label">T08: insert tape roll onto stand</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t08.jpg" data-src="./assets/videos/real2sim/insert_tape_roll_onto_stand_episode_000003.mp4" aria-label="T08: insert tape roll onto stand">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="9 of 16" data-task="T09" inert aria-hidden="true">
+              <h3 class="task-label">T09: put pan on stove</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t09.jpg" data-src="./assets/videos/real2sim/put_pan_on_stove_episode_000000.mp4" aria-label="T09: put pan on stove">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="10 of 16" data-task="T10" inert aria-hidden="true">
+              <h3 class="task-label">T10: cover blue and green cubes with blue and green cups</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t10.jpg" data-src="./assets/videos/real2sim/cover_blue_and_green_cubes_with_blue_and_green_cups_episode_000001.mp4" aria-label="T10: cover blue and green cubes with blue and green cups">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="11 of 16" data-task="T11" inert aria-hidden="true">
+              <h3 class="task-label">T11: cover steamer with lid</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t11.jpg" data-src="./assets/videos/real2sim/cover_steamer_with_lid_episode_000000.mp4" aria-label="T11: cover steamer with lid">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="12 of 16" data-task="T12" inert aria-hidden="true">
+              <h3 class="task-label">T12: hang hat on stand</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t12.jpg" data-src="./assets/videos/real2sim/hang_blue_hat_on_stand_episode_000004.mp4" aria-label="T12: hang hat on stand">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="13 of 16" data-task="T13" inert aria-hidden="true">
+              <h3 class="task-label">T13: put banana into basket</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t13.jpg" data-src="./assets/videos/real2sim/put_banana_into_basket_episode_000000.mp4" aria-label="T13: put banana into basket">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="14 of 16" data-task="T14" inert aria-hidden="true">
+              <h3 class="task-label">T14: close laptop lid</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t14.jpg" data-src="./assets/videos/real2sim/close_laptop_rear_silver_maskguard_episode_000000.mp4" aria-label="T14: close laptop lid">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="15 of 16" data-task="T15" inert aria-hidden="true">
+              <h3 class="task-label">T15: put cup on mat</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t15.jpg" data-src="./assets/videos/real2sim/put_cup_on_mat_episode_000007.mp4" aria-label="T15: put cup on mat">Your browser does not support embedded video.</video>
+            </article>
+            <article class="task-slide" role="group" aria-roledescription="slide" aria-label="16 of 16" data-task="T16" inert aria-hidden="true">
+              <h3 class="task-label">T16: stand bottle upright</h3>
+              <video controls muted loop playsinline preload="none" width="1650" height="892" poster="./assets/images/real2sim/t16.jpg" data-src="./assets/videos/real2sim/stand_bottle_episode_000000.mp4" aria-label="T16: stand bottle upright">Your browser does not support embedded video.</video>
+            </article>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="carousel-arrow previous-task" aria-label="Previous task"><span aria-hidden="true">&#10094;</span></button>
+            <span class="task-counter" aria-live="polite" aria-atomic="true">7 / 16</span>
+            <button type="button" class="carousel-arrow next-task" aria-label="Next task"><span aria-hidden="true">&#10095;</span></button>
+          </div>
+          <div class="task-pagination" aria-label="Choose a task">
+            <button type="button" class="task-dot" data-task-index="0" aria-label="Show T01: insert butter into pot"></button>
+            <button type="button" class="task-dot" data-task-index="1" aria-label="Show T02: press masher in pot"></button>
+            <button type="button" class="task-dot" data-task-index="2" aria-label="Show T03: put orange into basket and lift basket"></button>
+            <button type="button" class="task-dot" data-task-index="3" aria-label="Show T04: put oreo cup into basket and lift basket"></button>
+            <button type="button" class="task-dot" data-task-index="4" aria-label="Show T05: put ice cream into bowl"></button>
+            <button type="button" class="task-dot" data-task-index="5" aria-label="Show T06: cover blue cube with blue cup"></button>
+            <button type="button" class="task-dot" data-task-index="6" aria-label="Show T07: sweep cube with brush" aria-current="true"></button>
+            <button type="button" class="task-dot" data-task-index="7" aria-label="Show T08: insert tape roll onto stand"></button>
+            <button type="button" class="task-dot" data-task-index="8" aria-label="Show T09: put pan on stove"></button>
+            <button type="button" class="task-dot" data-task-index="9" aria-label="Show T10: cover blue and green cubes with blue and green cups"></button>
+            <button type="button" class="task-dot" data-task-index="10" aria-label="Show T11: cover steamer with lid"></button>
+            <button type="button" class="task-dot" data-task-index="11" aria-label="Show T12: hang hat on stand"></button>
+            <button type="button" class="task-dot" data-task-index="12" aria-label="Show T13: put banana into basket"></button>
+            <button type="button" class="task-dot" data-task-index="13" aria-label="Show T14: close laptop lid"></button>
+            <button type="button" class="task-dot" data-task-index="14" aria-label="Show T15: put cup on mat"></button>
+            <button type="button" class="task-dot" data-task-index="15" aria-label="Show T16: stand bottle upright"></button>
+          </div>
+        </div>
+        <p class="visualization-note">Some simulation head-view backgrounds have been postprocessed for visualization.</p>
         <hr class="pipeline-divider">
       </div>
     </section>
