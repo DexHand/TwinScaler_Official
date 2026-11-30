@@ -1,0 +1,16 @@
+The project-page header layout follows:
+https://github.com/DexHand/MobileManiBench_Website/tree/page
+https://dexhand.github.io/MobileManiBench_Website/
+
+The reference website credits the NeRFies template:
+https://github.com/nerfies/nerfies.github.io
+and states a Creative Commons Attribution-ShareAlike 4.0 International license
+for its webpage: https://creativecommons.org/licenses/by-sa/4.0/
+
+The included Bulma and Font Awesome files retain their original copyright and
+license notices in the distributed source. Research content, author identities,
+and resource availability belong to the TwinScaler project.
+
+Only author profile URLs explicitly present in the reference website have been
+reused. Other author names currently have no profile URL. Paper, Code and Dataset
+buttons intentionally use the local homepage URL until public links are supplied.
