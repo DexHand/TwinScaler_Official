@@ -7,10 +7,10 @@
   <title>TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation</title>
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans:400,600,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/index.css?v=baseline-1">
+  <link rel="stylesheet" href="./static/css/index.css?v=scaling-video-1">
   <script defer src="./static/js/fontawesome.all.min.js"></script>
   <script defer src="./static/js/task-carousel.js?v=1"></script>
-  <script defer src="./static/js/baseline-videos.js?v=1"></script>
+  <script defer src="./static/js/section-videos.js?v=1"></script>
 </head>
 <body>
   <main>
@@ -244,7 +244,7 @@
     </section>
     <section class="section pipeline-section" aria-labelledby="scaling-pipeline-title">
       <div class="container is-max-desktop">
-        <h2 id="scaling-pipeline-title" class="title is-3 has-text-centered has-text-weight-bold">Sim Trajectory Scaling</h2>
+        <h2 id="scaling-pipeline-title" class="title is-3 has-text-centered has-text-weight-bold">Sim Data Scaling</h2>
         <hr class="pipeline-divider">
         <figure class="pipeline-figure">
           <img src="./assets/images/scaler_framework.png" width="5680" height="1555" loading="lazy" alt="TwinScaler trajectory scaling through Gaussian initial-state sampling, SkillMimicGen trajectory generation, scene augmentation, policy training, and simulation and real-world deployment.">
@@ -252,6 +252,7 @@
             Overview of our automated data scaling pipeline. Gaussian sampling expands object initial state coverage, SkillMimicGen generates successful trajectories, and scene augmentation diversifies visual appearances. Together, they produce four groups of synthetic trajectories spanning IND/OOD initial states and visual appearances for policy training and deployment in simulation and the real world.
           </figcaption>
         </figure>
+        <video class="scaling-video" controls muted loop playsinline preload="none" width="2080" height="1360" poster="./assets/images/dataset_text.jpg" data-src="./assets/videos/dataset_text.mp4" aria-label="Sim Data Scaling">Your browser does not support embedded video.</video>
         <hr class="pipeline-divider">
       </div>
     </section>

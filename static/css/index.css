@@ -227,7 +227,8 @@ a:focus-visible {
   }
 }
 
-.baseline-video {
+.baseline-video,
+.scaling-video {
   display: block;
   width: 100%;
   height: auto;
@@ -305,4 +306,8 @@ a:focus-visible {
 .baseline-table-scroll:focus-visible {
   outline: 3px solid hsl(204, 86%, 53%);
   outline-offset: 3px;
+}
+
+.scaling-video {
+  margin-top: 1.5rem;
 }

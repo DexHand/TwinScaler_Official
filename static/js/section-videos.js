@@ -1,4 +1,4 @@
-document.querySelectorAll('.baseline-video').forEach((video) => {
+document.querySelectorAll('.baseline-video, .scaling-video').forEach((video) => {
   new IntersectionObserver(([entry]) => {
     if (entry.isIntersecting) {
       if (!video.hasAttribute('src')) {
