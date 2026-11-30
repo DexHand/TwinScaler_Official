@@ -11,6 +11,7 @@ The included Bulma and Font Awesome files retain their original copyright and
 license notices in the distributed source. Research content, author identities,
 and resource availability belong to the TwinScaler project.
 
-Only author profile URLs explicitly present in the reference website have been
-reused. Other author names currently have no profile URL. Paper, Code and Dataset
-buttons intentionally use the local homepage URL until public links are supplied.
+Author profile URLs come from the reference website or links supplied by the
+authors. Names without a supplied profile currently have no profile URL. Paper,
+Code and Dataset buttons intentionally use the local homepage URL until public
+links are supplied.
