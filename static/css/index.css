@@ -87,6 +87,13 @@ body {
   background-color: #f0f0f0;
 }
 
+.results-caption {
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+  line-height: 1.65;
+  text-align: left;
+}
+
 .task-carousel {
   min-width: 0;
 }
