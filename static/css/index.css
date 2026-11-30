@@ -308,12 +308,9 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
-.scaling-video {
-  margin-top: 1.5rem;
-}
-
-.policy-task-carousel {
-  margin-top: 2rem;
+[aria-labelledby="scaling-pipeline-title"] .pipeline-figure figcaption,
+[aria-labelledby="policy-transfer-title"] .pipeline-figure figcaption {
+  margin-block: 1.5rem;
 }
 
 .policy-task-carousel .task-slide video {
