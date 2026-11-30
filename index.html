@@ -97,19 +97,6 @@
       </div>
     </section>
 
-    <section class="section pipeline-section" aria-labelledby="scaling-pipeline-title">
-      <div class="container is-max-desktop">
-        <h2 id="scaling-pipeline-title" class="title is-3 has-text-centered">Trajectory Scaling</h2>
-        <hr class="pipeline-divider">
-        <figure class="pipeline-figure">
-          <img src="./assets/images/scaler_framework.png" width="5680" height="1555" loading="lazy" alt="TwinScaler trajectory scaling through Gaussian initial-state sampling, SkillMimicGen trajectory generation, scene augmentation, policy training, and simulation and real-world deployment.">
-          <figcaption>
-            Overview of our automated data scaling pipeline. Gaussian sampling expands object initial state coverage, SkillMimicGen generates successful trajectories, and scene augmentation diversifies visual appearances. Together, they produce four groups of synthetic trajectories spanning IND/OOD initial states and visual appearances for policy training and deployment in simulation and the real world.
-          </figcaption>
-        </figure>
-        <hr class="pipeline-divider">
-      </div>
-    </section>
 
     <section class="section results-section" aria-labelledby="real2sim-results-title">
       <div class="container is-max-desktop">
@@ -251,6 +238,19 @@
             </table>
           </div>
           <figcaption id="baseline-table-caption">Quantitative comparison of interaction quality, visual quality, and reconstruction efficiency across different real-to-sim methods. Interaction and visual quality are evaluated by replaying recorded robot actions in reconstructed scenes. Paired values report TwinScaler / DROID results, each averaged over 32 selected episodes. Bold and underlined values indicate the best and second-best results, respectively.</figcaption>
+        </figure>
+        <hr class="pipeline-divider">
+      </div>
+    </section>
+    <section class="section pipeline-section" aria-labelledby="scaling-pipeline-title">
+      <div class="container is-max-desktop">
+        <h2 id="scaling-pipeline-title" class="title is-3 has-text-centered">Trajectory Scaling</h2>
+        <hr class="pipeline-divider">
+        <figure class="pipeline-figure">
+          <img src="./assets/images/scaler_framework.png" width="5680" height="1555" loading="lazy" alt="TwinScaler trajectory scaling through Gaussian initial-state sampling, SkillMimicGen trajectory generation, scene augmentation, policy training, and simulation and real-world deployment.">
+          <figcaption>
+            Overview of our automated data scaling pipeline. Gaussian sampling expands object initial state coverage, SkillMimicGen generates successful trajectories, and scene augmentation diversifies visual appearances. Together, they produce four groups of synthetic trajectories spanning IND/OOD initial states and visual appearances for policy training and deployment in simulation and the real world.
+          </figcaption>
         </figure>
         <hr class="pipeline-divider">
       </div>
