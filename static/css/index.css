@@ -319,3 +319,7 @@ a:focus-visible {
 .policy-task-carousel .task-slide video {
   aspect-ratio: 16 / 9;
 }
+
+.policy-transfer-caption p + p {
+  margin-top: 1rem;
+}
