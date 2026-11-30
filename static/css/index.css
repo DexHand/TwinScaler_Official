@@ -317,11 +317,6 @@ a:focus-visible {
   aspect-ratio: 16 / 9;
 }
 
-[aria-labelledby="correlation-check-title"] .pipeline-figure img {
-  width: 80%;
-  margin-inline: auto;
-}
-
 [aria-labelledby="correlation-check-title"] .pipeline-figure + .pipeline-divider {
   margin-top: 0.75rem;
 }
