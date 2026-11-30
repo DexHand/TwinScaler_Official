@@ -310,9 +310,18 @@ a:focus-visible {
 
 [aria-labelledby="scaling-pipeline-title"] .pipeline-figure figcaption,
 [aria-labelledby="policy-transfer-title"] .pipeline-figure figcaption {
-  margin-block: 1.5rem;
+  margin-bottom: 0.75rem;
 }
 
 .policy-task-carousel .task-slide video {
   aspect-ratio: 16 / 9;
+}
+
+[aria-labelledby="correlation-check-title"] .pipeline-figure img {
+  width: 80%;
+  margin-inline: auto;
+}
+
+[aria-labelledby="correlation-check-title"] .pipeline-figure + .pipeline-divider {
+  margin-top: 0.75rem;
 }
